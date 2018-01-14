@@ -2,6 +2,7 @@ Here are listed features and order that they will be added. If you have an idea,
 don't hesitate, just write in the [issues section](https://github.com/evebook/web/issues/new) or on [gitter](https://gitter.im/EVE-Book/Lobby), we love new ideas :)
 
 # Alpha
+- [ ] Initial design
 - [x] Authentication with EVE SSO
 - [ ] Character Profiles
 - [ ] Corporation Profiles
@@ -13,7 +14,7 @@ don't hesitate, just write in the [issues section](https://github.com/evebook/we
 - [ ] zKillboard statistics on character/corporation/alliance profiles
 
 # Beta
-- [ ] Implement real design
+- [ ] Improve design
 - [ ] Better posts support (images, Open Graph embedding)
 - [ ] Tags/Categories on posts
 - [ ] More events on profile pages (kills, deaths, in game achievements, anything public and interesting)
