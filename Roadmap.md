@@ -26,5 +26,6 @@ don't hesitate, just write in the [issues section](https://github.com/evebook/we
 # Release
 - [ ] Make everything work
 - [ ] Likes, emoji responses on posts and comments
+- [ ] Add tipping with in game isk (if it can be done)
 - [ ] Achievements on platform actions
 - [ ] ... Suggestions from beta testers ...
