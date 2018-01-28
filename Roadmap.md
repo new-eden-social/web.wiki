@@ -4,9 +4,9 @@ don't hesitate, just write in the [issues section](https://github.com/evebook/we
 # Alpha
 - [ ] Initial design
 - [x] Authentication with EVE SSO
-- [ ] Character Profiles
-- [ ] Corporation Profiles
-- [ ] Alliance Profiles
+- [x] Character Profiles
+- [x] Corporation Profiles
+- [x] Alliance Profiles
 - [ ] Posts
 - [ ] Hierarchical comments on posts
 - [ ] Follow profiles
