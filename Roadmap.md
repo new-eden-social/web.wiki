@@ -1,5 +1,5 @@
 Here are listed features and order that they will be added. If you have an idea,
-don't hesitate, just write in the [issues section](https://github.com/evebook/web/issues/new) or on [gitter](https://gitter.im/EVE-Book/Lobby), we love new ideas :)
+don't hesitate, just write in the [issues section](https://github.com/evebook/web/issues/new) or on [slack #evebook](https://www.fuzzwork.co.uk/tweetfleet-slack-invites/), we love new ideas :)
 
 # Alpha
 - [ ] Initial design
