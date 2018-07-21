@@ -2,12 +2,12 @@ Here are listed features and order that they will be added. If you have an idea,
 don't hesitate, just write in the [issues section](https://github.com/evebook/web/issues/new) or on [slack #evebook](https://www.fuzzwork.co.uk/tweetfleet-slack-invites/), we love new ideas :)
 
 # Alpha
-- [ ] Initial design
+- [x] Initial design
 - [x] Authentication with EVE SSO
 - [x] Character Profiles
 - [x] Corporation Profiles
 - [x] Alliance Profiles
-- [ ] Posts
+- [x] Posts
 - [ ] Hierarchical comments on posts (reddit/facebook like) (meybe voting? or is that too much?)
 - [ ] Follow profiles
 - [ ] Feed algorithm, posts from following users, trending...
